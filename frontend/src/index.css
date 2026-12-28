@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070B14;
+    color: #F8FAFC;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #070B14;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+.terminal-card {
+  @apply bg-[#0F1623] border border-slate-800/80 rounded-xl shadow-lg;
+}
+
+.terminal-input {
+  @apply bg-[#070B14] border border-slate-700/80 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-emerald-500 transition-colors;
+}
+
+.terminal-btn-primary {
+  @apply bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-4 py-2 rounded-lg text-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.terminal-btn-secondary {
+  @apply bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-medium px-4 py-2 rounded-lg text-sm transition-all disabled:opacity-50;
+}

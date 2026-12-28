@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: kerala-lotto-intelligence-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: kerala_lotto_intelligence
+      - key: USE_MONGOMOCK_FALLBACK
+        value: "false"
+      - key: CORS_ORIGINS
+        sync: false

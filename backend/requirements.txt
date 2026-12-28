@@ -1,0 +1,15 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+pymongo>=4.6.0
+mongomock>=4.1.2
+pandas>=2.2.0
+numpy>=2.0.0
+scipy>=1.13.0
+openpyxl>=3.1.2
+pdfplumber>=0.11.0
+pypdf>=4.0.0
+beautifulsoup4>=4.12.3
+requests>=2.31.0
+python-dotenv>=1.0.1
+gunicorn>=22.0.0
+pytest>=8.0.0
